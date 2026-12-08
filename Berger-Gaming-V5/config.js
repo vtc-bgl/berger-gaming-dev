@@ -1,0 +1,1 @@
+window.BG = { discord: "https://discord.gg/berger" };
